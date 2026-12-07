@@ -1,0 +1,7 @@
+saida*
+*.o
+kmeans
+kmeans_parallel
+kmeans_mpi_bcast
+kmeans_omp
+kmeans_cuda
